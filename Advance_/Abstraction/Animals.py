@@ -34,7 +34,3 @@ cow = Cow()
 dog.sound()
 cat.sound()
 cow.sound()
-
-
-# this is a test 
-# if this appears on git thsi is a successfully thing.
